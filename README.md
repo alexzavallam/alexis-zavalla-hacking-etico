@@ -1,28 +1,23 @@
-# Alexis Zavalla — Hacking ético
+# Ethical Hacking — Learning Portfolio
 
-Homepage brutalista para consultoría de hacking ético. Un solo archivo (`index.html`), sin dependencias ni build. Usa Google Fonts (Archivo Black y Space Mono).
+A personal space for documenting cybersecurity learning, controlled experiments and ethical hacking practice.
 
-## Publicar en GitHub Pages
+## Scope
 
-1. Crea un repositorio nuevo en GitHub (por ejemplo `hacking-etico`).
-2. Sube estos archivos a la raíz del repo.
-3. Ve a **Settings → Pages**.
-4. En **Source** elige **Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-5. Guarda. En uno o dos minutos quedará en `https://TU-USUARIO.github.io/hacking-etico/`.
+The repository is intended to showcase learning notes, labs and technical explorations conducted in environments where testing is explicitly authorized.
 
-### Con la terminal
+## Responsible practice
 
-```bash
-cd alexis-zavalla-hacking-etico
-git init -b main
-git add .
-git commit -m "Homepage inicial"
-git remote add origin https://github.com/TU-USUARIO/hacking-etico.git
-git push -u origin main
-```
+- Test only systems you own or have explicit written permission to assess.
+- Keep experiments isolated from production systems and third-party services.
+- Do not publish credentials, personal data, access tokens or sensitive findings.
+- Document scope, methodology, evidence and remediation responsibly.
+- Clearly distinguish practice labs and illustrative examples from commissioned security assessments.
 
-## Qué editar
+## Project status
 
-- Correo de contacto: busca `mailto:` en `index.html`.
-- Casos y servicios: son ejemplos. Reemplázalos por trabajos reales.
-- Colores: variables al inicio del `<style>` (`--blue`, `--orange`, `--paper`, `--ink`).
+This is a learning and documentation portfolio. The presence of a topic or demonstration does not imply a professional certification, client engagement or completed security audit.
+
+## Author
+
+Alex Zavalla — https://github.com/alexzavallam
